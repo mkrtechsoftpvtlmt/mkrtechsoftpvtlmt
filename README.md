@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./MKRTECHSOFT_banner_under_500KB.jpg" width="100%" alt="MKRTECHSOFT Banner">
+  <img src="./MKR%20Techsoft%20AI%20Marketing%20Banner.png" width="100%" alt="MKRTECHSOFT Banner">
 </p>
 
 <h1 align="center">MKR TECHSOFT PRIVATE LIMITED</h1>
